@@ -1,6 +1,6 @@
 /* FITTRACK service worker: precache app shell, stale-while-revalidate for the rest.
    Bump VERSION whenever you change any file so installed apps update. */
-const VERSION = 'fittrack-v1';
+const VERSION = 'fittrack-v2';
 const ASSETS = [
   './', './index.html', './css/style.css', './js/app.js', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png'
